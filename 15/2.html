@@ -1,0 +1,59 @@
+<div id="main" style="width:1000px;height:650px;"></div>
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<script>
+var chart = echarts.init(document.getElementById('main'));
+
+chart.setOption({
+    title: {
+        text: '购物流程中各个环节的预期与实际转化率',
+        left: 'center'
+    },
+    legend: {
+        bottom: 10,
+        data: ['浏览网站', '放入购物车', '生成订单', '支付订单', '完成交易']
+    },
+    series: [{
+        type: 'funnel',
+        left: '10%',
+        width: '55%',
+        top: '14%',
+        bottom: '18%',
+        min: 0,
+        max: 100,
+        minSize: '0%',
+        maxSize: '100%',
+        sort: 'descending',
+        gap: 2,
+        label: {
+            show: true,
+            position: 'right',
+            formatter: function(p) {
+                return '预期' + p.name + ': ' + p.value + '%';
+            }
+        },
+        labelLine: {
+            show: true
+        },
+        itemStyle: {
+            borderColor: '#fff',
+            borderWidth: 2
+        },
+        data: [
+            { value: 100, name: '浏览网站', itemStyle: { color: '#798BC9' } },
+            { value: 88, name: '放入购物车', itemStyle: { color: '#A9D48E' } },
+            { value: 60, name: '生成订单', itemStyle: { color: '#F4D68D' } },
+            { value: 40, name: '支付订单', itemStyle: { color: '#E58D8D' } },
+            { value: 25, name: '完成交易', itemStyle: { color: '#8CC7D9' } }
+        ]
+    }],
+    graphic: {
+        elements: [
+            { type: 'text', left: '36%', top: '21%', style: { text: '80%', fill: '#fff', fontSize: 18 } },
+            { type: 'text', left: '36%', top: '34%', style: { text: '50%', fill: '#fff', fontSize: 18 } },
+            { type: 'text', left: '36%', top: '48%', style: { text: '30%', fill: '#fff', fontSize: 18 } },
+            { type: 'text', left: '36%', top: '62%', style: { text: '10%', fill: '#fff', fontSize: 18 } },
+            { type: 'text', left: '36%', top: '75%', style: { text: '5%', fill: '#fff', fontSize: 18 } }
+        ]
+    }
+});
+</script>
