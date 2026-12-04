@@ -107,6 +107,15 @@ Postman 中创建的集合 `iHRM人力资源_邱梓轩`、环境 `iHRM_Environme
 
 ![4.3 newman测试报告_执行汇总表](screenshots/4.3_newman测试报告_执行汇总表.jpg)
 
+---
+
+### 第 5 问　提交成功截图
+
+用例文件、Postman 集合与环境、newman 测试报告和实验报告已提交到远程仓库（GitHub），提交记录如下：
+
+![5.1 提交成功_GitHub提交记录](screenshots/5.1_提交成功_GitHub提交记录.png)
+
+
 
 
 
